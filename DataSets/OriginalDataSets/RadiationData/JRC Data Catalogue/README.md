@@ -19,3 +19,7 @@ De Cort, Marc; Sangiorgi, Marco; Hernandez Ceballos, Miguel Angel; Vanzo, Stefan
 De Cort, Marc; Sangiorgi, Marco; Hernandez Ceballos, Miguel Angel; Vanzo, Stefano; Nweke, Eje; Tognoli, Pier Valerio; Tollefsen, Tore (2026): REM data bank - Year 1991. European Commission, Joint Research Centre [Dataset] doi: 10.2905/JRC.K2CZP68 PID: http://data.europa.eu/89h/jrc-10117-10008
 
 European Commission, Joint Research Centre (1991). REM Data Bank - year 1990. JRC Data Catalogue, doi:10.2905/JRC.1624928.
+
+European Commission, Joint Research Centre (1993). REM Data Bank - year 1992. [online] JRC Data Catalogue. Available at: https://data.jrc.ec.europa.eu/dataset/jrc-10117-10009 [Accessed 6 Dec. 2026].
+
+European Commission, Joint Research Centre (1994). REM Data Bank - year 1993. JRC Data Catalogue. doi:10.2905/JRC.XCG3P3G.
