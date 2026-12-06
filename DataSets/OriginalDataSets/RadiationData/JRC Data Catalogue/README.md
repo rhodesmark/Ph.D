@@ -51,3 +51,13 @@ European Commission, Joint Research Centre (2008). REM Data Bank - year 2008. Eu
 European Commission, Joint Research Centre (2009). REM Data Bank - year 2009. JRC Data Catalogue. doi:https://doi.org/10.2905/JRC.T8Q29ER.
 
 European Commission, Joint Research Centre (2010). REM Data Bank - year 2010. JRC Data Catalogue. doi:10.2905/JRC.2FPAFF0.
+
+European Commission, Joint Research Centre (2011). REM Data Bank - year 2011. JRC Data Catalogue. doi:10.2905/JRC.YPK9F9R.
+
+European Commission, Joint Research Centre (2012). REM Data Bank - year 2012. Europa.eu. doi:10.2905/JRC.CPRXHSG.
+
+European Commission, Joint Research Centre (2013). REM Data Bank - year 2013. JRC Data Catalogue. doi:10.2905/JRC.NDV0PJ0.
+
+European Commission, Joint Research Centre (2014). REM Data Bank - year 2014. Europa.eu. doi:10.2905/JRC.R6MSTQ0.
+
+European Commission, Joint Research Centre (2015). REM Data Bank - year 2015. Europa.eu. doi:10.2905/JRC.CCQG9T0.
