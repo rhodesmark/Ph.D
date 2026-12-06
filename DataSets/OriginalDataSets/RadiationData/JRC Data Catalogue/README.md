@@ -71,3 +71,9 @@ European Commission, Joint Research Centre (2018). REM Data Bank - year 2018. JR
 European Commission, Joint Research Centre (2019). REM Data Bank - year 2019. Europa.eu. doi:10.2905/JRC.PCRQJ28.
 
 European Commission, Joint Research Centre (2024c). REM Data Bank - year 2020. Europa.eu. doi:10.2905/JRC.F34W30R.
+
+European Commission, Joint Research Centre (2021). REM Data Bank - year 2021. JRC Data Catalogue. doi:10.2905/JRC.3W7PTHR.
+
+European Commission, Joint Research Centre (2022). REM Data Bank - year 2022. JRC Data Catalogue. doi:10.2905/JRC.E2WWCX8.
+
+European Commission, Joint Research Centre (2023). REM Data Bank - year 2023. JRC Data Catalogue. doi:10.2905/JRC.0JQBEP8.
