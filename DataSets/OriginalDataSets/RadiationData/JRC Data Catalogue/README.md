@@ -23,3 +23,11 @@ European Commission, Joint Research Centre (1991). REM Data Bank - year 1990. JR
 European Commission, Joint Research Centre (1993). REM Data Bank - year 1992. [online] JRC Data Catalogue. Available at: https://data.jrc.ec.europa.eu/dataset/jrc-10117-10009 [Accessed 6 Dec. 2026].
 
 European Commission, Joint Research Centre (1994). REM Data Bank - year 1993. JRC Data Catalogue. doi:10.2905/JRC.XCG3P3G.
+
+
+
+European Commission, Joint Research Centre (1996). REM Data Bank - year 1995. [online] JRC Data Catalogue. Available at: https://data.jrc.ec.europa.eu/dataset/jrc-10117-10012 [Accessed 6 Dec. 2026].
+
+European Commission, Joint Research Centre (1997). REM Data Bank - year 1996. [online] JRC Data Catalogue. Available at: https://data.jrc.ec.europa.eu/dataset/jrc-10117-10013 [Accessed 6 Dec. 2026].
+
+European Commission, Joint Research Centre (1999). REM Data Bank - year 1998. [online] JRC Data Catalogue. Available at: https://data.jrc.ec.europa.eu/dataset/jrc-10117-10015 [Accessed 6 Dec. 2026].
