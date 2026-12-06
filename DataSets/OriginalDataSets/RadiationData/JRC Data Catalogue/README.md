@@ -17,3 +17,5 @@ De Cort, Marc; Sangiorgi, Marco; Hernandez Ceballos, Miguel Angel; Vanzo, Stefan
 
 1991 REM Data Set Reference
 De Cort, Marc; Sangiorgi, Marco; Hernandez Ceballos, Miguel Angel; Vanzo, Stefano; Nweke, Eje; Tognoli, Pier Valerio; Tollefsen, Tore (2026): REM data bank - Year 1991. European Commission, Joint Research Centre [Dataset] doi: 10.2905/JRC.K2CZP68 PID: http://data.europa.eu/89h/jrc-10117-10008
+
+European Commission, Joint Research Centre (1991). REM Data Bank - year 1990. JRC Data Catalogue, doi:10.2905/JRC.1624928.
