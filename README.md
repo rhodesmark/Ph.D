@@ -1,13 +1,13 @@
 Everything relating to my Ph.D is located within this repository.
-
-University of Gloucestershire Ph.D Files.
-Research Project Files.
-Thesis Drafts, Chapter Drafts.
-Ph.D Viva Resporces.
-Data Sets, Original and Processed.
-GammaNet System Files.
-Source Code.
-
-Plus Much More.
-
+<br>
+University of Gloucestershire Ph.D Files.<br>
+Research Project Files.<br>
+Thesis Drafts, Chapter Drafts.<br>
+Ph.D Viva Resporces.<br>
+Data Sets, Original and Processed.<br>
+GammaNet System Files.<br>
+Source Code.<br>
+<br>
+Plus Much More.<br>
+<br>
 Ph.D Repository
