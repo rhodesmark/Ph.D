@@ -1,0 +1,90 @@
+Location,Units,Mean,Standard Deviation,Max,Min,,
+Aberdaron  ,µGy/h  ,0.11,0.01,0.13,0.09,2010,3
+Aberporth  ,µGy/h  ,0.12,0.00,0.13,0.11,2010,3
+Aldergrove (Belfast Airport)  ,µGy/h  ,0.09,0.00,0.12,0.08,2010,3
+Applecross  ,µGy/h  ,0.12,0.00,0.13,0.11,2010,3
+Aultbea  ,µGy/h  ,0.11,0.01,0.13,0.08,2010,3
+Aviemore  ,µGy/h  ,0.14,0.01,0.16,0.12,2010,3
+Ballypatrick Forest  ,µGy/h  ,0.11,0.01,0.16,0.10,2010,3
+Benbecula  ,µGy/h  ,0.09,0.01,0.10,0.08,2010,3
+Bishopton  ,µGy/h  ,0.10,0.00,0.12,0.09,2010,3
+Boscombe Down  ,µGy/h  ,0.11,0.01,0.13,0.09,2010,3
+Boulmer  ,µGy/h  ,0.14,0.01,0.16,0.12,2010,3
+Brooms Barn  ,µGy/h  ,0.10,0.01,0.16,0.09,2010,3
+Camborne  ,µGy/h  ,0.14,0.00,0.15,0.13,2010,3
+Carlisle  ,µGy/h  ,0.11,0.01,0.14,0.10,2010,3
+Carmoney  ,µGy/h  ,0.10,0.00,0.11,0.09,2010,3
+Charterhall  ,µGy/h  ,0.11,0.01,0.14,0.10,2010,3
+Church Fenton  ,µGy/h  ,0.11,0.01,0.17,0.09,2010,3
+Clunie  ,µGy/h  ,0.12,0.00,0.13,0.11,2010,3
+Coleshill  ,µGy/h  ,0.11,0.00,0.14,0.10,2010,3
+Coningsby  ,µGy/h  ,0.09,0.01,0.16,0.09,2010,3
+Dalcross (Inverness Airport)  ,µGy/h  ,0.14,0.00,0.16,0.13,2010,3
+Dyce (Aberdeen Airport)  ,µGy/h  ,0.12,0.00,0.16,0.11,2010,3
+East Malling  ,µGy/h  ,0.10,0.00,0.14,0.09,2010,3
+Eskdalemuir  ,µGy/h  ,0.10,0.01,0.14,0.10,2010,3
+Eskmeals  ,µGy/h  ,0.10,0.01,0.14,0.08,2010,3
+Exeter  ,µGy/h  ,0.15,0.01,0.16,0.13,2010,3
+Fylingdales  ,µGy/h  ,0.10,0.01,0.15,0.09,2010,3
+Gatwick  ,µGy/h  ,0.12,0.01,0.15,0.10,2010,3
+Glenanne  ,µGy/h  ,0.11,0.01,0.14,0.10,2010,3
+Guernsey  ,µGy/h  ,0.09,0.00,0.10,0.08,2010,3
+Heathrow*  ,µGy/h  ,0.12,0.01,0.16,0.10,2010,3
+Herstmonceux  ,µGy/h  ,0.10,0.00,0.14,0.09,2010,3
+Hurn (Bournemouth)  ,µGy/h  ,0.09,0.00,0.11,0.08,2010,3
+Inverbervie  ,µGy/h  ,0.12,0.01,0.15,0.11,2010,3
+Jersey  ,µGy/h  ,0.10,0.00,0.17,0.09,2010,3
+Kirkwall  ,µGy/h  ,0.10,0.00,0.12,0.09,2010,3
+Lake Vyrnwy  ,µGy/h  ,0.11,0.01,0.16,0.10,2010,3
+Langdon Bay  ,µGy/h  ,0.10,0.01,0.15,0.08,2010,3
+Leconfield  ,µGy/h  ,0.12,0.00,0.18,0.11,2010,3
+Leeming  ,µGy/h  ,0.11,0.00,0.16,0.10,2010,3
+Lerwick*  ,µGy/h  ,0.11,0.01,0.14,0.09,2010,3
+Leuchars  ,µGy/h  ,0.11,0.01,0.15,0.09,2010,3
+Liscombe  ,µGy/h  ,0.13,0.01,0.16,0.12,2010,3
+London (Grays Inn)*  ,µGy/h  ,0.08,0.00,0.10,0.07,2010,3
+Lossiemouth  ,µGy/h  ,0.09,0.01,0.11,0.08,2010,3
+Lydd (Airport)  ,µGy/h  ,0.08,0.00,0.13,0.07,2010,3
+Lyneham  ,µGy/h  ,0.10,0.00,0.12,0.08,2010,3
+Machrihanish  ,µGy/h  ,0.10,0.00,0.18,0.09,2010,3
+Manston  ,µGy/h  ,0.10,0.01,0.14,0.09,2010,3
+Marham  ,µGy/h  ,0.09,0.00,0.14,0.08,2010,3
+Mepal  ,µGy/h  ,0.11,0.01,0.16,0.10,2010,3
+Milford Haven  ,µGy/h  ,0.11,0.00,0.13,0.10,2010,3
+Mumbles Head  ,µGy/h  ,0.10,0.01,0.13,0.08,2010,3
+Nottingham WC (Watnall)  ,µGy/h  ,0.11,0.01,0.18,0.10,2010,3
+Oban  ,µGy/h  ,0.13,0.01,0.14,0.11,2010,3
+Odiham  ,µGy/h  ,0.09,0.00,0.12,0.08,2010,3
+Pershore  ,µGy/h  ,0.12,0.00,0.15,0.11,2010,3
+Plymouth  ,µGy/h  ,0.13,0.01,0.15,0.11,2010,3
+Portland Bill  ,µGy/h  ,0.10,0.01,0.12,0.08,2010,3
+Prestwick  ,µGy/h  ,0.08,0.00,0.12,0.07,2010,3
+Rhyl  ,µGy/h  ,0.13,0.01,0.15,0.12,2010,3
+Ronaldsway (Isle of Man)  ,µGy/h  ,0.10,0.01,0.14,0.09,2010,3
+Scilly  ,µGy/h  ,0.15,0.01,0.16,0.13,2010,3
+Shawbury  ,µGy/h  ,0.10,0.00,0.13,0.09,2010,3
+Shin  ,µGy/h  ,0.12,0.01,0.14,0.11,2010,3
+Shobdon  ,µGy/h  ,0.12,0.01,0.14,0.11,2010,3
+Shoeburyness  ,µGy/h  ,0.11,0.00,0.16,0.10,2010,3
+Squires Gate (Blackpool)  ,µGy/h  ,0.09,0.00,0.14,0.08,2010,3
+St Angelo  ,µGy/h  ,0.11,0.01,0.23,0.10,2010,3
+St Athan  ,µGy/h  ,0.10,0.00,0.12,0.09,2010,3
+St Catherines (Isle of Wight)  ,µGy/h  ,0.11,0.00,0.12,0.10,2010,3
+St Mawgan  ,µGy/h  ,0.13,0.01,0.14,0.11,2010,3
+Stoer Head  ,µGy/h  ,0.12,0.00,0.13,0.10,2010,3
+Stornoway  ,µGy/h  ,0.10,0.00,0.11,0.09,2010,3
+Strathallan  ,µGy/h  ,0.11,0.00,0.13,0.10,2010,3
+Thorney Island  ,µGy/h  ,0.12,0.00,0.15,0.11,2010,3
+Tiree  ,µGy/h  ,0.09,0.00,0.10,0.08,2010,3
+Trawscoed  ,µGy/h  ,0.11,0.00,0.13,0.10,2010,3
+Tulloch Bridge  ,µGy/h  ,0.12,0.01,0.14,0.11,2010,3
+Turnhouse (Edinburgh Airport)  ,µGy/h  ,0.10,0.00,0.13,0.09,2010,3
+Valley  ,µGy/h  ,0.10,0.00,0.13,0.09,2010,3
+Waddington  ,µGy/h  ,0.10,0.01,0.16,0.09,2010,3
+Warcop Range  ,µGy/h  ,0.11,0.00,0.15,0.10,2010,3
+Wattisham  ,µGy/h  ,0.09,0.00,0.15,0.08,2010,3
+West Freugh  ,µGy/h  ,0.09,0.00,0.14,0.08,2010,3
+Wick*  ,µGy/h  ,0.13,0.01,0.14,0.11,2010,3
+Wilsden (Bingley)  ,µGy/h  ,0.11,0.01,0.15,0.09,2010,3
+Wittering  ,µGy/h  ,0.11,0.01,0.18,0.10,2010,3
+Yeovilton  ,µGy/h  ,0.11,0.00,0.13,0.10,2010,3
