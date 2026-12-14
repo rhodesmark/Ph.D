@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 26.5.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 595.3 995.2" style="enable-background:new 0 0 595.3 995.2;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#FFFFFF;stroke:#F9B233;stroke-width:7;stroke-miterlimit:10;}
+	.st1{font-family:'MyriadPro-Bold';}
+	.st2{font-size:20px;}
+	.st3{fill:#FFFFFF;stroke:#E30613;stroke-width:7;stroke-miterlimit:10;}
+	.st4{fill:none;stroke:#E30613;stroke-width:5;stroke-miterlimit:10;}
+	.st5{font-size:27px;}
+	.st6{font-size:15px;}
+</style>
+<circle class="st0" cx="64.8" cy="118.4" r="37"/>
+<text transform="matrix(1 0 0 1 126.6441 93.9235)" class="st1 st2">Radiaiton Tolerance Project</text>
+<circle class="st3" cx="64.8" cy="225.9" r="37"/>
+<text transform="matrix(1 0 0 1 127.436 203.9938)" class="st1 st2">Tx/Rx Module Range Project</text>
+<circle class="st3" cx="65.6" cy="333.4" r="37"/>
+<text transform="matrix(1 0 0 1 128.2882 311.5004)" class="st1 st2">Temperature Tolerance Project</text>
+<circle class="st3" cx="65.6" cy="441.9" r="37"/>
+<text transform="matrix(1 0 0 1 128.2882 419.9812)" class="st1 st2">GPS Module Accuracy Project</text>
+<circle class="st3" cx="66.8" cy="550.3" r="37"/>
+<text transform="matrix(1 0 0 1 129.493 528.462)" class="st1 st2">Wireless Network Project</text>
+<circle class="st3" cx="67.4" cy="658.8" r="37"/>
+<text transform="matrix(1 0 0 1 130.0834 636.9428)" class="st1 st2">Arduino Power Supply Project</text>
+<circle class="st3" cx="66.8" cy="767.3" r="37"/>
+<text transform="matrix(1 0 0 1 129.493 745.4236)" class="st1 st2">GPRS 3g/4g/5g Project</text>
+<circle class="st3" cx="66.8" cy="875.8" r="37"/>
+<text transform="matrix(1 0 0 1 129.493 853.9044)" class="st1 st2">Final Field Research Project</text>
+<path class="st4" d="M558.8,979.5H32.6c-8.4,0-15.2-6.8-15.2-15.2V842.9c0-8.4,6.8-15.2,15.2-15.2h526.2c8.4,0,15.2,6.8,15.2,15.2
+	v121.4C574.1,972.7,567.2,979.5,558.8,979.5z"/>
+<text transform="matrix(1 0 0 1 39.6496 39.0919)" class="st1 st5">My Research Project Timeline 2022  - 2026</text>
+<text transform="matrix(1 0 0 1 58.2421 111.0213)"><tspan x="0" y="0" class="st1 st6">In</tspan><tspan x="-22.7" y="18" class="st1 st6">Progress</tspan></text>
+<text transform="matrix(1 0 0 1 127.7358 113.0213)" class="st1 st6">Project Date: April 2023</text>
+</svg>
